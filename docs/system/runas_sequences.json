@@ -1,0 +1,196 @@
+{
+  "runas_sequences": [
+    {
+      "runes": "Fehu",
+      "raw": "Fehu",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/fehu.png",
+      "heading": "Runa de la Riqueza y la Abundancia",
+      "line": "Fehu - Prosperidad, riqueza material, energía de manifestación.",
+      "page_index": null
+    },
+    {
+      "runes": "Uruz",
+      "raw": "Uruz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/uruz.png",
+      "heading": "Runa de la Fuerza y la Salud",
+      "line": "Uruz - Fuerza física, vitalidad, curación y resistencia.",
+      "page_index": null
+    },
+    {
+      "runes": "Thurisaz",
+      "raw": "Thurisaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/thurisaz.png",
+      "heading": "Runa de la Protección y el Cambio",
+      "line": "Thurisaz - Protección, fuerza destructiva, impulso para el cambio.",
+      "page_index": null
+    },
+    {
+      "runes": "Ansuz",
+      "raw": "Ansuz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/ansuz.png",
+      "heading": "Runa de la Comunicación y la Sabiduría",
+      "line": "Ansuz - Comunicación divina, inspiración, sabiduría y lenguaje.",
+      "page_index": null
+    },
+    {
+      "runes": "Raidho",
+      "raw": "Raidho",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/raidho.png",
+      "heading": "Runa del Viaje y el Movimiento",
+      "line": "Raidho - Viaje físico y espiritual, ritmo, progreso y justicia.",
+      "page_index": null
+    },
+    {
+      "runes": "Kenaz",
+      "raw": "Kenaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/kenaz.png",
+      "heading": "Runa del Conocimiento y la Iluminación",
+      "line": "Kenaz - Conocimiento interno, creatividad, iluminación y claridad.",
+      "page_index": null
+    },
+    {
+      "runes": "Gebo",
+      "raw": "Gebo",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/gebo.png",
+      "heading": "Runa del Regalo y la Asociación",
+      "line": "Gebo - Generosidad, intercambio, regalos y alianzas.",
+      "page_index": null
+    },
+    {
+      "runes": "Wunjo",
+      "raw": "Wunjo",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/wunjo.png",
+      "heading": "Runa de la Alegría y la Armonía",
+      "line": "Wunjo - Alegría, felicidad, armonía y realización personal.",
+      "page_index": null
+    },
+    {
+      "runes": "Hagalaz",
+      "raw": "Hagalaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/hagalaz.png",
+      "heading": "Runa del Caos y la Transformación",
+      "line": "Hagalaz - Cambios bruscos, fuerzas naturales, destrucción y renacimiento.",
+      "page_index": null
+    },
+    {
+      "runes": "Nauthiz",
+      "raw": "Nauthiz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/nauthiz.png",
+      "heading": "Runa de la Necesidad y la Resistencia",
+      "line": "Nauthiz - Necesidad, restricción, paciencia y fuerza interna.",
+      "page_index": null
+    },
+    {
+      "runes": "Isa",
+      "raw": "Isa",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/isa.png",
+      "heading": "Runa del Estancamiento y la Paciencia",
+      "line": "Isa - Congelamiento, pausa, introspección y claridad mental.",
+      "page_index": null
+    },
+    {
+      "runes": "Jera",
+      "raw": "Jera",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/jera.png",
+      "heading": "Runa de la Cosecha y los Ciclos",
+      "line": "Jera - Cosecha, recompensa, ciclos naturales y justicia kármica.",
+      "page_index": null
+    },
+    {
+      "runes": "Eihwaz",
+      "raw": "Eihwaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/eihwaz.png",
+      "heading": "Runa de la Protección y la Conexión",
+      "line": "Eihwaz - Protección, conexión con lo divino, fuerza interior.",
+      "page_index": null
+    },
+    {
+      "runes": "Perthro",
+      "raw": "Perthro",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/perthro.png",
+      "heading": "Runa del Misterio y el Destino",
+      "line": "Perthro - Destino, azar, secretos y renacimiento.",
+      "page_index": null
+    },
+    {
+      "runes": "Algiz",
+      "raw": "Algiz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/algiz.png",
+      "heading": "Runa de la Protección y la Defensa",
+      "line": "Algiz - Protección divina, instinto de supervivencia, escudo energético.",
+      "page_index": null
+    },
+    {
+      "runes": "Sowilo",
+      "raw": "Sowilo",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/sowilo.png",
+      "heading": "Runa del Sol y la Victoria",
+      "line": "Sowilo - Energía solar, éxito, claridad y poder personal.",
+      "page_index": null
+    },
+    {
+      "runes": "Tiwaz",
+      "raw": "Tiwaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/tiwaz.png",
+      "heading": "Runa de la Justicia y el Sacrificio",
+      "line": "Tiwaz - Justicia, honor, sacrificio y victoria en batallas legales.",
+      "page_index": null
+    },
+    {
+      "runes": "Berkano",
+      "raw": "Berkano",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/berkano.png",
+      "heading": "Runa de la Fertilidad y el Crecimiento",
+      "line": "Berkano - Fertilidad, crecimiento, nacimiento y cuidado maternal.",
+      "page_index": null
+    },
+    {
+      "runes": "Ehwaz",
+      "raw": "Ehwaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/ehwaz.png",
+      "heading": "Runa del Movimiento y el Progreso",
+      "line": "Ehwaz - Movimiento, cambio, progreso y colaboración.",
+      "page_index": null
+    },
+    {
+      "runes": "Mannaz",
+      "raw": "Mannaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/mannaz.png",
+      "heading": "Runa de la Humanidad y la Comunidad",
+      "line": "Mannaz - Humanidad, conciencia colectiva, sabiduría social y colaboración.",
+      "page_index": null
+    },
+    {
+      "runes": "Laguz",
+      "raw": "Laguz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/laguz.png",
+      "heading": "Runa del Agua y la Intuición",
+      "line": "Laguz - Intuición, emociones, flujo y curación emocional.",
+      "page_index": null
+    },
+    {
+      "runes": "Ingwaz",
+      "raw": "Ingwaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/ingwaz.png",
+      "heading": "Runa de la Fertilidad y la Energía Masculina",
+      "line": "Ingwaz - Fertilidad, energía masculina, gestación y realización.",
+      "page_index": null
+    },
+    {
+      "runes": "Dagaz",
+      "raw": "Dagaz",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/dagaz.png",
+      "heading": "Runa del Amanecer y la Transformación",
+      "line": "Dagaz - Transformación, iluminación, equilibrio y nuevos comienzos.",
+      "page_index": null
+    },
+    {
+      "runes": "Othala",
+      "raw": "Othala",
+      "runaUrl": "https://ejemplo-bd.com/imagenes/runas/othala.png",
+      "heading": "Runa de la Herencia y el Hogar",
+      "line": "Othala - Herencia, propiedades, hogar y sabiduría ancestral.",
+      "page_index": null
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "protocols": [
+    {
+      "name": "Secuencia de Respuesta Rúnica General",
+      "description": "Método de 5 pasos para invocar cualquier runa en situaciones de emergencia, combinando intención, respiración y voz.",
+      "modality": ["imaginado", "hablado", "corporal"],
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Elige la runa y trázala en el aire, sobre la piel o imagínala brillando frente a ti.",
+          "notes": "La forma atrae la atención y activa el flujo energético."
+        },
+        {
+          "step_number": 2,
+          "instruction": "Respira lento: inhala por la nariz contando 4, retén 2 segundos, exhala por la boca contando 6.",
+          "notes": "La respiración estabiliza la corriente y despeja la mente."
+        },
+        {
+          "step_number": 3,
+          "instruction": "Susurra o tararea el nombre de la runa tres veces.",
+          "notes": "La vibración abre un camino para la energía invocada."
+        },
+        {
+          "step_number": 4,
+          "instruction": "Lleva la conciencia a la zona que necesita atención (pecho, zona de dolor, abdomen).",
+          "notes": "No fuerces, solo permite que la energía se dirija allí."
+        },
+        {
+          "step_number": 5,
+          "instruction": "Permanece en calma, sin hacer nada, hasta que la respiración se serene.",
+          "notes": "La quietud es donde la runa completa su trabajo."
+        }
+      ],
+      "related_runes": ["Todas"]
+    },
+    {
+      "name": "Runas de Extremidades",
+      "description": "Método para trazar runas directamente sobre el cuerpo, ideal para aliviar dolor, tensión o ansiedad localizada.",
+      "modality": ["escrito", "corporal", "hablado"],
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Identifica la zona del cuerpo que necesita atención (dolor, opresión, cosquilleo).",
+          "notes": "Deja que la intuición guíe."
+        },
+        {
+          "step_number": 2,
+          "instruction": "Descansa la mano sobre la zona y siente su pulso hasta que se caliente.",
+          "notes": "Conecta con el ritmo interno."
+        },
+        {
+          "step_number": 3,
+          "instruction": "Con la yema del dedo (con agua, ceniza o pigmento natural), traza la runa sobre la piel.",
+          "notes": "No rompas la piel. La delicadeza es clave."
+        },
+        {
+          "step_number": 4,
+          "instruction": "Respira hacia la runa, imaginando que la luz se derrama desde sus líneas hacia los tejidos.",
+          "notes": "Inhala por la nariz, exhala por la boca."
+        },
+        {
+          "step_number": 5,
+          "instruction": "Susurra el nombre de la runa con voz suave.",
+          "notes": "La vibración viaja a través de músculos y huesos."
+        },
+        {
+          "step_number": 6,
+          "instruction": "Detente y deja que la energía se asiente. Observa si la zona se suaviza o la respiración se profundiza.",
+          "notes": "La repetición suave (hasta 3 veces) es más efectiva que la fuerza."
+        }
+      ],
+      "related_runes": ["Algiz", "Thurisaz", "Berkano", "Wunjo", "Nauthiz"]
+    },
+    {
+      "name": "Ale-Runes (Runas de Agua)",
+      "description": "Método para cargar agua o bebida con la energía de una runa, ideal para ingestión y equilibrio interno.",
+      "modality": ["escrito", "hablado", "corporal"],
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Elige un recipiente (arcilla, madera, vidrio) y llénalo con agua tranquila.",
+          "notes": "El agua calmada retiene mejor la intención."
+        },
+        {
+          "step_number": 2,
+          "instruction": "Dibuja la runa en el aire, justo sobre la superficie del agua.",
+          "notes": "La energía se acumula en el espacio entre el dedo y el líquido."
+        },
+        {
+          "step_number": 3,
+          "instruction": "Exhala suavemente sobre el agua para que la superficie tiemble.",
+          "notes": "La respiración activa la runa."
+        },
+        {
+          "step_number": 4,
+          "instruction": "Susurra el nombre de la runa tres veces sobre el agua.",
+          "notes": "Primero despierta, luego une, luego sella."
+        },
+        {
+          "step_number": 5,
+          "instruction": "Bebe lentamente, saboreando cada sorbo. Imagina la runa viajando con el agua por tu cuerpo.",
+          "notes": "Puedes añadir una gota de miel o sal para fijar la intención."
+        },
+        {
+          "step_number": 6,
+          "instruction": "Si compartes, pasa la copa en sentido horario. Cada persona debe pausar, respirar y agradecer en silencio.",
+          "notes": "La gratitud cierra el círculo de curación."
+        },
+        {
+          "step_number": 7,
+          "instruction": "Vierte los restos en la tierra o bajo una planta, con una palabra de agradecimiento.",
+          "notes": "Devuelve la energía al ciclo natural."
+        }
+      ],
+      "related_runes": ["Ansuz", "Laguz", "Sowilo", "Jera"]
+    },
+    {
+      "name": "Runas de Ramas",
+      "description": "Método para transferir energía pesada o dolor a un árbol o a la tierra, liberando carga emocional o física.",
+      "modality": ["imaginado", "hablado", "corporal"],
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Encuentra un árbol que te llame (abedul para renovación, roble para fuerza, etc.) o, si no hay, la tierra misma.",
+          "notes": "Acércate con respeto, sin prisa."
+        },
+        {
+          "step_number": 2,
+          "instruction": "Sincroniza tu respiración con el susurro del árbol o el ritmo de la tierra.",
+          "notes": "Respira una vez por ti, una por el árbol, una por el espacio entre ambos."
+        },
+        {
+          "step_number": 3,
+          "instruction": "Coloca la palma sobre la corteza o el suelo.",
+          "notes": "Siente el pulso lento y fresco."
+        },
+        {
+          "step_number": 4,
+          "instruction": "Traza la runa en el aire frente al tronco o con los dedos en la tierra.",
+          "notes": "La marca se suspende en el aliento, no se talla en el árbol."
+        },
+        {
+          "step_number": 5,
+          "instruction": "Habla en voz baja una frase sencilla: 'Toma lo que me pesa, dale nueva forma'.",
+          "notes": "Imagina el peso deslizándose hacia las raíces."
+        },
+        {
+          "step_number": 6,
+          "instruction": "Espera hasta sentir un cambio: liberación de tensión, exhalación larga, ligereza.",
+          "notes": "El intercambio se completa cuando sientes alivio."
+        },
+        {
+          "step_number": 7,
+          "instruction": "Retira la mano, inclínate en agradecimiento y lávate las manos con agua limpia o deja que la lluvia las toque.",
+          "notes": "El lavado marca el final del ritual y el inicio del descanso."
+        }
+      ],
+      "related_runes": ["Eihwaz", "Laguz", "Thurisaz", "Berkano"]
+    },
+    {
+      "name": "Creación de Amuleto Rúnico",
+      "description": "Método para crear un bastón curativo o amuleto que lleve contigo la energía de una runa para protección o equilibrio continuo.",
+      "modality": ["escrito", "hablado", "corporal"],
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Elige un trozo de madera caída naturalmente, pergamino o tela.",
+          "notes": "El abedul renueva, el serbal protege, el fresno fortalece."
+        },
+        {
+          "step_number": 2,
+          "instruction": "Limpia la superficie y sostenla contra tu corazón hasta que su temperatura se iguale a la tuya.",
+          "notes": "La sincronización energetiza el material."
+        },
+        {
+          "step_number": 3,
+          "instruction": "Con una cuchilla o piedra afilada, talla o dibuja una sola runa en la superficie.",
+          "notes": "Los trazos deben ser lentos y deliberados, acompañados de la respiración."
+        },
+        {
+          "step_number": 4,
+          "instruction": "Colorea la runa con pigmento natural o aceite.",
+          "notes": "El color despierta las líneas."
+        },
+        {
+          "step_number": 5,
+          "instruction": "Envuelve la base con hilo de lino o lana, susurrando tres intenciones simples (ej: 'Para mantener a raya el miedo').",
+          "notes": "El hilo sella la intención en movimiento."
+        },
+        {
+          "step_number": 6,
+          "instruction": "Lleva el amuleto cerca del pecho, bajo la ropa.",
+          "notes": "Se calentará con tu calor y aprenderá el ritmo de tu corazón."
+        },
+        {
+          "step_number": 7,
+          "instruction": "Cuando sientas que ha cumplido su función (la madera se siente más ligera), quémalo o entiérralo con gratitud.",
+          "notes": "Nunca lo deseches sin reconocimiento."
+        }
+      ],
+      "related_runes": ["Algiz", "Thurisaz", "Eihwaz", "Sowilo", "Nauthiz"]
+    },
+    {
+      "name": "Práctica de Galdr (Canto Rúnico)",
+      "description": "Método de voz y respiración para vibrar el nombre de la runa, alineando cuerpo y energía a través del sonido.",
+      "modality": ["hablado", "corporal"],
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Siéntate erguido, en un lugar tranquilo. Cierra los ojos y equilibra la respiración (inhalar nariz, exhalar boca).",
+          "notes": "Calma la mente antes de comenzar."
+        },
+        {
+          "step_number": 2,
+          "instruction": "Susurra o tararea el nombre de la runa al exhalar, tres veces.",
+          "notes": "Cada repetición debe ser más suave que la anterior."
+        },
+        {
+          "step_number": 3,
+          "instruction": "Pausa entre cada canto, inhalando de nuevo.",
+          "notes": "Las pausas permiten que la vibración se integre."
+        },
+        {
+          "step_number": 4,
+          "instruction": "Coloca una mano en el pecho o en la zona de dolor mientras cantas.",
+          "notes": "La mano guía la vibración hacia donde se necesita."
+        },
+        {
+          "step_number": 5,
+          "instruction": "Al terminar, permanece en quietud con la boca cerrada.",
+          "notes": "La curación se completa en el silencio posterior."
+        }
+      ],
+      "related_runes": ["Ansuz", "Laguz", "Wunjo", "Manaz", "Dagaz"]
+    },
+    {
+      "name": "Reinicio Rúnico de Un Minuto",
+      "description": "Secuencia rápida de 4 pasos para calmar la mente y el cuerpo cuando no hay claridad o tiempo para elegir una runa específica.",
+      "modality": ["imaginado", "hablado", "corporal"],
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Traza una línea ascendente en el aire y crúzala una vez (cualquier runa).",
+          "notes": "El gesto marca tu presencia y abre el espacio."
+        },
+        {
+          "step_number": 2,
+          "instruction": "Inhala profundamente por la nariz hasta el abdomen, exhala por la boca hasta relajar los hombros.",
+          "notes": "Deja que cada respiración se alargue naturalmente."
+        },
+        {
+          "step_number": 3,
+          "instruction": "Susurra un sonido puro (zumbido, sílaba, nombre de la calma) tres veces.",
+          "notes": "El volumen no mayor que el viento entre las hojas."
+        },
+        {
+          "step_number": 4,
+          "instruction": "Quedate quieto en silencio. Observa cómo el corazón se ralentiza y la respiración se amplía.",
+          "notes": "No hagas nada, no pienses en nada. Solo sé."
+        }
+      ],
+      "related_runes": ["Todas"]
+    },
+    {
+      "name": "Limpieza y Renovación de Runas",
+      "description": "Método para purificar runas talladas, dibujadas o trazadas, liberándolas de energía acumulada y restaurando su capacidad de trabajo.",
+      "modality": ["escrito", "hablado", "corporal"],
+      "steps": [
+        {
+          "step_number": 1,
+          "instruction": "Si la runa es tallada o dibujada en un objeto: enjuágala con agua corriente fría, pásala por humo de hierbas o expónla a la luz solar/lunar brevemente.",
+          "notes": "Susurra 'Límpiate, vuelve a fluir' durante la purificación."
+        },
+        {
+          "step_number": 2,
+          "instruction": "Si la runa está trazada en piel o papel: lava tus manos o exhala suavemente sobre el dibujo, visualizando cómo la energía se dispersa.",
+          "notes": "La intención de liberación es clave."
+        },
+        {
+          "step_number": 3,
+          "instruction": "Una vez purificada, retraza la runa lentamente, con gratitud.",
+          "notes": "No la redibujes con fuerza; recuérdale que debe despertar."
+        },
+        {
+          "step_number": 4,
+          "instruction": "Pronuncia su nombre una vez y deja que tu aliento selle la renovación.",
+          "notes": "La runa queda vacía de residuos y lista para un nuevo propósito."
+        },
+        {
+          "step_number": 5,
+          "instruction": "Guarda el símbolo en un lugar limpio o colócalo en la tierra durante una noche si necesita descarga profunda.",
+          "notes": "Nunca almacenes sin limpiar; nunca deseches sin agradecer."
+        }
+      ],
+      "related_runes": ["Todas"]
+    }
+  ]
+}

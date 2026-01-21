@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "444817778828",
+    "project_id": "terapia-4bb02",
+    "storage_bucket": "terapia-4bb02.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444817778828:android:66ee359c27d4037e7473a9",
+        "android_client_info": {
+          "package_name": "com.publicar3d.TerapIA"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444817778828-gvg76mh7eqmf2do9c3hoeqbippf5qus7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.publicar3d.TerapIA",
+            "certificate_hash": "9222ecc51366eebb5e21f4fb74e64760c4ab971c"
+          }
+        },
+        {
+          "client_id": "444817778828-k30ikicbutn28oja24viu9pvrkic0kor.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL7RgpwvmlFlTULZz15A_mFVFdi1eX5Sw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444817778828-k30ikicbutn28oja24viu9pvrkic0kor.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "444817778828-9i3ijcdmmtjvtqvjgmp0rh13ntcruijf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.terapia.terapiaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444817778828:android:97d25dce8b08b21c7473a9",
+        "android_client_info": {
+          "package_name": "com.terapia.terapia_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "444817778828-k30ikicbutn28oja24viu9pvrkic0kor.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL7RgpwvmlFlTULZz15A_mFVFdi1eX5Sw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "444817778828-k30ikicbutn28oja24viu9pvrkic0kor.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "444817778828-9i3ijcdmmtjvtqvjgmp0rh13ntcruijf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.terapia.terapiaApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,94 @@
+
+  void _showProtocolsModal(BuildContext context, RunasProvider provider) {
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      builder: (context) => Container(
+        height: MediaQuery.of(context).size.height * 0.7,
+        decoration: const BoxDecoration(
+          color: Color(0xFF1A1D2D),
+          borderRadius: BorderRadius.only(topLeft: Radius.circular(30), topRight: Radius.circular(30)),
+        ),
+        child: Column(
+          children: [
+            // Handle bar
+            Center(
+              child: Container(
+                margin: const EdgeInsets.only(top: 16, bottom: 24),
+                width: 40,
+                height: 4,
+                decoration: BoxDecoration(color: Colors.white24, borderRadius: BorderRadius.circular(2)),
+              ),
+            ),
+            
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 24.0),
+              child: Row(
+                children: [
+                   Text('Selecciona un Método', style: GoogleFonts.cinzel(fontSize: 20, fontWeight: FontWeight.bold, color: Colors.white)),
+                ],
+              ),
+            ),
+            
+            const SizedBox(height: 16),
+            
+            Expanded(
+              child: ListView.builder(
+                padding: const EdgeInsets.all(24),
+                itemCount: provider.availableProtocols.length,
+                itemBuilder: (context, index) {
+                  final protocol = provider.availableProtocols[index];
+                  final isSelected = protocol.id == provider.selectedProtocol?.id;
+                  
+                  return GestureDetector(
+                    onTap: () {
+                      provider.selectProtocol(protocol);
+                      Navigator.pop(context);
+                    },
+                    child: Container(
+                      margin: const EdgeInsets.only(bottom: 16),
+                      padding: const EdgeInsets.all(16),
+                      decoration: BoxDecoration(
+                        color: isSelected ? Colors.cyanAccent.withOpacity(0.1) : Colors.white.withOpacity(0.05),
+                        borderRadius: BorderRadius.circular(16),
+                        border: Border.all(color: isSelected ? Colors.cyanAccent : Colors.white10),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Row(
+                            children: [
+                              Expanded(
+                                child: Text(
+                                  protocol.name,
+                                  style: TextStyle(
+                                    fontWeight: FontWeight.bold, 
+                                    color: isSelected ? Colors.cyanAccent : Colors.white,
+                                    fontSize: 16
+                                  ),
+                                ),
+                              ),
+                              if (isSelected) const Icon(Icons.check_circle, color: Colors.cyanAccent, size: 20),
+                            ],
+                          ),
+                          const SizedBox(height: 8),
+                          Text(
+                            protocol.description,
+                            style: TextStyle(color: Colors.white60, fontSize: 13),
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                          ),
+                        ],
+                      ),
+                    ),
+                  );
+                },
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+} // End of Class

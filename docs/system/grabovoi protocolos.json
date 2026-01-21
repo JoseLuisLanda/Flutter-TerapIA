@@ -1,0 +1,224 @@
+{
+  "protocolos_grabovoi": [
+    {
+      "nombre": "Protocolo Base: La Esfera de Materia Viva",
+      "descripcion": "Protocolo versátil para normalización de eventos y salud, basado en la concentración en una esfera de luz para contener y proyectar información correctiva.",
+      "tipo": "grabovoi",
+      "dificultad": "básico",
+      "duracion_minutos": 10,
+      "categoria": "general",
+      "pasos": [
+        {
+          "orden": 1,
+          "accion": "Estado de Preparación (Punto Cero)",
+          "descripcion": "Situarse en estado de neutralidad emocional activa. Usar secuencia 319817318 (Macro Salvación)."
+        },
+        {
+          "orden": 2,
+          "accion": "Construcción Geométrica",
+          "descripcion": "Visualizar una esfera de luz blanco-plateada frente a la frente, a 50 cm."
+        },
+        {
+          "orden": 3,
+          "accion": "Inserción de Datos",
+          "descripcion": "Seleccionar y visualizar la secuencia numérica dentro de la esfera (ej. 23 74 555 para dolor de cabeza)."
+        },
+        {
+          "orden": 4,
+          "accion": "Dinamización (El Spin)",
+          "descripcion": "Hacer girar la esfera (horario para materializar, antihorario para limpiar)."
+        },
+        {
+          "orden": 5,
+          "accion": "Proyección y Asimilación",
+          "descripcion": "Reducir y proyectar la esfera en el cuerpo o lanzarla al futuro según el objetivo."
+        },
+        {
+          "orden": 6,
+          "accion": "Fijación del Resultado",
+          "descripcion": "Concluir con la afirmación 'Ilumino este resultado...' y usar secuencia 741."
+        }
+      ]
+    },
+    {
+      "nombre": "Protocolo de Limpieza: El Extrusor de Memoria Emocional",
+      "descripcion": "Para eliminar bloqueos subconscientes derivados de traumas pasados antes de realizar pilotajes de atracción.",
+      "tipo": "grabovoi",
+      "dificultad": "intermedio",
+      "duracion_minutos": 15,
+      "categoria": "limpieza",
+      "pasos": [
+        {
+          "orden": 1,
+          "accion": "Diagnóstico Informacional",
+          "descripcion": "Localizar la sensación de malestar y visualizarla como mancha oscura en el campo áurico."
+        },
+        {
+          "orden": 2,
+          "accion": "Secuenciación de Limpieza",
+          "descripcion": "Usar códigos como 1888948 o 91371985."
+        },
+        {
+          "orden": 3,
+          "accion": "La Tecnología del Extrusor",
+          "descripcion": "Visualizar un dispositivo de luz que absorba la mancha oscura."
+        },
+        {
+          "orden": 4,
+          "accion": "Transmutación",
+          "descripcion": "Observar cómo la energía se transforma en luz blanca o pétalos de rosa."
+        },
+        {
+          "orden": 5,
+          "accion": "Corrección Temporal",
+          "descripcion": "Proyectar la mente al pasado e insertar la secuencia 7819019425."
+        }
+      ]
+    },
+    {
+      "nombre": "Protocolo Avanzado: E=VS (Aceleración de Manifestación)",
+      "descripcion": "Fórmula para acelerar la manifestación de objetivos usando la relación Energía = Volumen × Velocidad de percepción.",
+      "tipo": "grabovoi",
+      "dificultad": "avanzado",
+      "duracion_minutos": 10,
+      "categoria": "aceleración",
+      "pasos": [
+        {
+          "orden": 1,
+          "accion": "Visualización de la Fórmula",
+          "descripcion": "Visualizar E=VS flotando frente a usted."
+        },
+        {
+          "orden": 2,
+          "accion": "Sustitución de Variables",
+          "descripcion": "Reemplazar E con el objetivo, V con sabiduría del Creador, S con máxima velocidad."
+        },
+        {
+          "orden": 3,
+          "accion": "Activación",
+          "descripcion": "Observar cómo las letras giran e intercambian luz, acelerando la manifestación."
+        }
+      ]
+    },
+    {
+      "nombre": "Técnica de la Toalla Húmeda para Dolor de Cabeza",
+      "descripcion": "Técnica físico-informacional para aliviar dolores de cabeza intensos usando agua como conductor de la información numérica.",
+      "tipo": "grabovoi",
+      "dificultad": "básico",
+      "duracion_minutos": 5,
+      "categoria": "salud",
+      "pasos": [
+        {
+          "orden": 1,
+          "accion": "Preparación del Material",
+          "descripcion": "Tomar una toalla pequeña y humedecerla con agua fría."
+        },
+        {
+          "orden": 2,
+          "accion": "Inscripción del Código",
+          "descripcion": "Escribir mentalmente o con el dedo la secuencia 23 74 555 sobre la tela."
+        },
+        {
+          "orden": 3,
+          "accion": "Aplicación",
+          "descripcion": "Colocar la toalla sobre la frente o nuca."
+        },
+        {
+          "orden": 4,
+          "accion": "Visualización",
+          "descripcion": "Visualizar cómo el agua transfiere la información ordenada del número al cerebro."
+        }
+      ]
+    },
+    {
+      "nombre": "Protocolo de Ventilación para Sistema Respiratorio",
+      "descripcion": "Sincronización de la respiración con códigos numéricos para armonizar el sistema respiratorio.",
+      "tipo": "grabovoi",
+      "dificultad": "intermedio",
+      "duracion_minutos": 7,
+      "categoria": "salud",
+      "pasos": [
+        {
+          "orden": 1,
+          "accion": "Visualización Inicial",
+          "descripcion": "Visualizar los pulmones llenos de luz azul celeste."
+        },
+        {
+          "orden": 2,
+          "accion": "Inserción del Código",
+          "descripcion": "Insertar mentalmente la secuencia 598 788 428 317 en los bronquios."
+        },
+        {
+          "orden": 3,
+          "accion": "Sincronización Respiratoria",
+          "descripcion": "Al inhalar, pensar en 598; al retener, en 788; al exhalar, liberar el resto."
+        }
+      ]
+    },
+    {
+      "nombre": "El Imán del Corazón para Atraer Pareja",
+      "descripcion": "Técnica para atraer a una pareja compatible mediante la emisión de pulsos magnéticos desde el corazón.",
+      "tipo": "grabovoi",
+      "dificultad": "intermedio",
+      "duracion_minutos": 10,
+      "categoria": "amor",
+      "pasos": [
+        {
+          "orden": 1,
+          "accion": "Amor Propio Previo",
+          "descripcion": "Activar código 396815 durante 3 días antes."
+        },
+        {
+          "orden": 2,
+          "accion": "Visualización del Pilar de Luz",
+          "descripcion": "Visualizar un pilar de luz rosa entrando por la cabeza y anclándose en el corazón."
+        },
+        {
+          "orden": 3,
+          "accion": "Inserción del Código",
+          "descripcion": "Colocar la secuencia 197 023 dentro del corazón."
+        },
+        {
+          "orden": 4,
+          "accion": "Emisión Magnética",
+          "descripcion": "Visualizar que el corazón emite pulsos magnéticos con el código, escaneando el mundo en busca de compatibilidad."
+        }
+      ]
+    },
+    {
+      "nombre": "Dolor de Rodillas - Protocolo de Regeneración Articular",
+      "descripcion": "Protocolo específico para regenerar cartílago y aliviar dolor en las rodillas mediante códigos de regeneración celular y visualización localizada.",
+      "tipo": "grabovoi",
+      "dificultad": "básico",
+      "duracion_minutos": 12,
+      "categoria": "salud",
+      "pasos": [
+        {
+          "orden": 1,
+          "accion": "Preparación y Enfoque",
+          "descripcion": "Sentarse en un lugar tranquilo, colocar las manos sobre las rodillas y respirar profundamente 3 veces."
+        },
+        {
+          "orden": 2,
+          "accion": "Código de Regeneración",
+          "descripcion": "Visualizar la secuencia 9187948181 (Regeneración Organismo) brillando en color plata dentro de la articulación."
+        },
+        {
+          "orden": 3,
+          "accion": "Esfera de Sanación Local",
+          "descripcion": "Imaginar una pequeña esfera de luz blanca dentro de cada rodilla, girando en sentido horario."
+        },
+        {
+          "orden": 4,
+          "accion": "Integración Celular",
+          "descripcion": "Sentir cómo la luz reorganiza las células del cartílago y reduce la inflamación."
+        },
+        {
+          "orden": 5,
+          "accion": "Sellado con Norma",
+          "descripcion": "Finalizar visualizando la secuencia 189 1014 (Salud Perfecta) envolviendo ambas piernas."
+        }
+      ]
+    }
+  ]
+}
